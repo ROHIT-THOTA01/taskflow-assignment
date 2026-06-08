@@ -1,0 +1,31 @@
+.admin-page { padding: 40px 0 80px; }
+
+.section-title {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text2);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.users-table { overflow: hidden; }
+
+.users-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.users-table th, .users-table td {
+  padding: 14px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.users-table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text3);
+  background: var(--bg3);
+}
+.users-table tr:last-child td { border-bottom: none; }
+.users-table tbody tr:hover { background: rgba(255,255,255,0.02); }

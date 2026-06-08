@@ -1,0 +1,80 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 24px;
+}
+
+.auth-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.auth-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.25;
+}
+.auth-orb1 {
+  width: 400px; height: 400px;
+  background: var(--accent);
+  top: -100px; right: -80px;
+}
+.auth-orb2 {
+  width: 300px; height: 300px;
+  background: var(--accent2);
+  bottom: -50px; left: -60px;
+}
+
+.auth-card {
+  position: relative;
+  z-index: 1;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: var(--shadow);
+}
+
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.auth-brand h1 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+.auth-brand h1 strong { color: var(--accent); }
+.brand-icon-lg { font-size: 2rem; color: var(--accent); }
+
+.auth-sub {
+  color: var(--text2);
+  font-size: 0.9rem;
+  margin-bottom: 28px;
+}
+
+.auth-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 12px;
+  margin-top: 4px;
+  font-size: 1rem;
+}
+
+.auth-footer {
+  text-align: center;
+  color: var(--text2);
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
