@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ⬡ TaskFlow API
 
 > Scalable REST API with JWT Authentication, Role-Based Access Control, and React frontend.
@@ -220,3 +221,6 @@ taskflow/
 
 - **Swagger UI**: `http://localhost:5000/api/docs` (interactive, try-it-out enabled)
 - **Postman**: Import `TaskFlow.postman_collection.json` — the Login request auto-saves the JWT token to `{{token}}` for all subsequent requests.
+=======
+# taskflow-assignment
+>>>>>>> 31a74ccbb149acc7f448bacf1f572237998688bd
